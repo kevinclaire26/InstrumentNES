@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<title>領借歸還/維修回廠</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="header">
+    <div><strong>NES 量儀器具</strong></div>
+    <div class="menu">
+      <a href="">Home</a>
+      <a href="">Basic Operations</a>
+      <a href="">Calibration Operations</a>
+      <a href="">Report query</a>
+      <a href="">Permission settings</a>
+        
+    </div>
+</div>
+
+<div class="search-wrapper">
+    
+    <!-- Search Input -->
+    <input type="text" id="searchInput" placeholder="Search instrument..." />
+
+    <!-- Category Filter -->
+    <select id="categoryFilter">
+        <option value="">All Categories</option>
+        <option value="Q">Q (Gauge)</option>
+        <option value="M">M (Measuring)</option>
+    </select>
+
+    <!-- Status Filter -->
+    <select id="statusFilter">
+        <option value="">All Status</option>
+        <option value="in_use">In Use</option>
+        <option value="available">Available</option>
+        <option value="repair">Under Repair</option>
+    </select>
+
+    <!-- Button -->
+    <button onclick="searchData()">Search</button>
+
+</div>
+
+<!-- Results -->
+<div id="results"></div>
+
+<div class="container">
+
+    <!-- Instrument Info -->
+    <div class="card">
+        <div class="row">
+            <div class="image-box">
+                <img src="https://via.placeholder.com/120">
+            </div>
+
+            <div style="flex:1;">
+                <div class="row">
+                    <label>Category</label>: <input value=""></label>
+                    <label>Year: <input value=""></label>
+                    <label>Serial Number: <input value=""></label>
+                    <label>Product Name: <input value=""></label>
+                </div>
+
+                <div class="row">
+                    <label>Specification: <input style="width:300px" value=""></label>
+                </div>
+
+                <div class="row">
+                    <label>Last Verification: 2025-11</label>
+                    <label>Next Verification: 2026-11</label>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Details -->
+    <div class="card">
+        <div class="row">
+            <label>Brand: <input value=""></label>
+            <label>Original part number: <input value=""></label>
+            <label>Purchase date: <input value=""></label>
+            <label>Verify: <input value=""></label>
+        </div>
+
+        <div class="row">
+            <label>Custodian: <input value=""></label>
+            <label>custodian: <input value=""></label>
+            <label>Storage location: <input value=""></label>
+        </div>
+    </div>
+
+    <!-- Actions -->
+    <div class="actions">
+        <button class="btn btn-yellow">⭐ Requisition</button>
+        <button class="btn btn-red">❌ return</button>
+        <button class="btn btn-orange">🔧 repair</button>
+        <button class="btn btn-red">🚚 Return to factory</button>
+    </div>
+
+    <!-- Table -->
+    <table>
+        <thead>
+            <tr>
+                <th>Instrument number</th>
+                <th>type</th>
+                <th>date</th>
+                <th>unit</th>
+                <th>personnel</th>
+                <th>Expected return</th>
+                <th>Actual return</th>
+                <th>state</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+        </tbody>
+    </table>
+
+</div>
+
+</body>
+</html>

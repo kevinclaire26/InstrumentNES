@@ -1,0 +1,154 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f6f8;
+}
+
+/* Top Bar */
+.header {
+    background: #12c2b0;
+    color: white;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header .menu span {
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+/* Container */
+.container {
+    padding: 20px;
+}
+
+/* Card */
+.card {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* Flex rows */
+.row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.row label {
+    font-size: 13px;
+    color: #333;
+}
+
+.row input {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+/* Image */
+.image-box {
+    width: 120px;
+}
+
+.image-box img {
+    width: 100%;
+}
+
+/* Buttons */
+.actions {
+    margin: 15px 0;
+}
+
+.btn {
+    padding: 8px 14px;
+    border-radius: 5px;
+    border: 1px solid;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.btn-yellow { background: #fff3cd; border-color: #ffc107; }
+.btn-red { background: #f8d7da; border-color: #dc3545; }
+.btn-orange { background: #ffe5b4; border-color: #fd7e14; }
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    font-size: 13px;
+    text-align: center;
+}
+
+th {
+    background: #e9ecef;
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #ffffff;
+    padding: 50px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    width: 350px;
+}
+
+.search-wrapper {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    background: #ffffff;
+    border: 1px solid #ddd;
+    padding: 12px;
+    border-radius: 6px;
+    width: 100%;
+    max-width: 700px;
+}
+
+.search-wrapper input,
+.search-wrapper select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.search-wrapper input {
+    flex: 1;
+}
+
+.search-wrapper button {
+    background: #12c2b0;
+    color: white;
+    border: none;
+    padding: 20px
+    border-radius: 4px;
+    cursor: pointer;
+   
+}
+
+.search-wrapper button:hover {
+    background: #0fa99a;
+}
+
+/* Results */
+#results {
+    margin-top: 15px;
+    font-size: 14px;
+}
+.result-item {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
